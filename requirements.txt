@@ -1,0 +1,36 @@
+# ============================================
+# AI Job Applier Bot — Dependencies
+# 100% Free • Zero Cost • Student-Friendly
+# ============================================
+
+# Web Automation
+playwright==1.49.1
+
+# AI / LLM (Google Gemini — Free Tier)
+google-generativeai==0.8.3
+
+# Embeddings (Local — Free, runs on CPU)
+sentence-transformers==3.3.1
+
+# Resume Parsing
+PyMuPDF==1.25.1
+python-docx==1.1.2
+
+# Dashboard
+streamlit==1.41.1
+
+# Scheduling
+APScheduler==3.10.4
+
+# Configuration
+python-dotenv==1.0.1
+pyyaml==6.0.2
+
+# CLI & Output
+rich==13.9.4
+
+# Data
+pandas==2.2.3
+
+# HTTP (backup for API calls)
+requests==2.32.3

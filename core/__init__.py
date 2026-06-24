@@ -1,0 +1,1 @@
+"""Core infrastructure module for AI Job Applier Bot."""
