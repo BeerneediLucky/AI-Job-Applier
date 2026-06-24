@@ -1,0 +1,1 @@
+"""Job portal scrapers and appliers module."""

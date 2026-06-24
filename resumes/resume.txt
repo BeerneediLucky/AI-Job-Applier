@@ -1,0 +1,82 @@
+Dinesh Akula
+QA AUTOMATION ENGINEER | PLAYWRIGHT (TYPESCRIPT) | API & DB TESTING | 5+ YEARS
+Phone: +91 7396250080 | Email: dinesha0080@gmail.com | Hyderabad, India
+
+QA Engineer with 5+ years of experience in Manual Testing, API Testing, Database Validation, and Test Automation. Experienced in Agile/Scrum environments with hands-on expertise in Playwright-TS, Postman, SQL, JIRA, and Azure DevOps. Skilled in designing scalable test scenarios, executing regression suites, validating APIs, and ensuring high-quality software delivery. Strong understanding of SDLC, STLC, and CI/CD-integrated testing workflows.
+
+TECHNICAL SKILLS
+
+Automation & Testing:
+- Playwright (UI Automation - TypeScript)
+- Manual Testing (Functional, Regression, Integration, UAT, Sanity, Smoke)
+- API Testing (Postman, REST APIs, Swagger UI)
+- Test Automation Framework
+- Data-Driven Testing
+- Cross-Browser Testing
+- Defect Life Cycle
+- End-to-End Testing
+- Test Case Design & Execution
+- Page Object Model (POM)
+- Regression Suite Automation
+- UI Automation Testing
+- Test Execution & Reporting
+- REST API Validation
+- Requirement Analysis
+
+Tools & Platforms:
+- JIRA
+- Azure DevOps (ADO)
+- Postman
+- Git (Version Control)
+- Visual Studio Code
+
+Database & Programming:
+- SQL (SQL Server)
+- Core Java (Basic)
+- TypeScript (Basic - for Playwright)
+
+DevOps & CI/CD:
+- CI/CD (Basic Knowledge - Azure DevOps Pipelines)
+- Microsoft Azure (Monitoring Application Insights)
+
+Methodologies:
+- Agile (Scrum)
+
+Productivity Tools:
+- GitHub Copilot, GPT 5.2
+
+PROFESSIONAL EXPERIENCE
+
+QA Engineer - Automation Focused, Deloitte (Contract - Source One Management Services Pvt Ltd)
+JUNE 2023 - PRESENT, Hyderabad, India
+- Performed functional, regression, and UAT testing for Omnia DNAV platform focusing on NAV calculations and compliance workflows.
+- Designed and executed detailed test cases to validate complex financial data processing and business logic.
+- Performed API validation using Postman & Swagger UI and database validation using SQL queries.
+- Logged and tracked defects using Azure DevOps, ensuring timely resolution.
+- Improved test coverage by creating reusable test scenarios, reducing regression effort by 20%.
+- Participated in sprint planning, daily stand-ups, and release validation activities.
+- Collaborated with cross-functional teams to ensure defect-free production releases.
+- Developed UI automation test scripts using Playwright for critical workflows to reduce manual regression effort.
+- Implemented Page Object Model (POM) design pattern for maintainable test automation.
+
+QA Engineer, Modern I Infotech
+JUNE 2021 - JUNE 2023, NASHIK, India
+- Designed and executed test plans and test cases based on business requirements.
+- Performed functional, integration, and cross-browser testing.
+- Conducted API testing using Postman and validated backend data using SQL.
+- Logged and managed defects in JIRA.
+- Contributed to keyword-driven automation framework using Selenium WebDriver (basic exposure).
+- Participated in client discussions and provided QA knowledge-sharing sessions.
+
+CERTIFICATIONS
+- Tricentis Tosca Automation Certified - AS1 & AS2
+
+EDUCATION
+- Bachelor of Engineering (B.E.) - 72%
+
+PROFESSIONAL COMPETENCIES
+- Analytical Thinking & Problem Solving
+- Critical Defect Analysis & Root Cause Identification
+- Stakeholder Communication & Product Demonstrations
+- Requirement Understanding & Test Strategy Planning
+- Cross-Team Collaboration in Agile Environments

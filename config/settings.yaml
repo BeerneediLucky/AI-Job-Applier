@@ -1,0 +1,60 @@
+# ============================================
+# AI Job Applier Bot — User Configuration
+# Edit this file with your profile & preferences
+# ============================================
+
+profile:
+  name: "Dinesh Akula"
+  email: "dinesha0080@gmail.com"
+  phone: "+91-7396250080"
+  location: "Hyderabad, India"
+  experience_years: 5
+
+skills:
+  - Playwright
+  - TypeScript
+  - API Testing
+  - Postman
+  - SQL
+  - Manual Testing
+  - Automation Testing
+  - Azure DevOps
+  - JIRA
+  - Selenium
+
+job_preferences:
+  roles:
+    - "QA Automation Engineer"
+    - "SDET"
+    - "QA Engineer"
+    - "Test Automation Engineer"
+    - "Software Test Engineer"
+  locations:
+    - "Hyderabad"
+    - "Bangalore"
+    - "Remote"
+    - "Mumbai"
+  job_type: "Full-time"           # Full-time, Part-time, Internship
+  experience_level: "Mid Level"    # Entry Level, Mid Level, Senior
+
+search:
+  min_match_score: 70              # Only apply to jobs with >= 70% match
+  max_applications_per_day: 25     # Safety limit
+  portals:
+    - linkedin
+    - naukri
+    - indeed
+
+resume:
+  path: "resumes/resume.txt"
+  format: "txt"                    # pdf, docx, or txt
+
+browser:
+  headless: false                  # true = invisible browser, false = visible
+  slow_mo: 1000                    # Milliseconds delay between actions
+  timeout: 30000                   # Max wait time (ms) for page elements
+
+notifications:
+  enabled: true
+  email_on_new_jobs: true
+  email_on_apply: true

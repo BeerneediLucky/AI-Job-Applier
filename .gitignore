@@ -1,0 +1,57 @@
+# ============================================
+# AI Job Applier Bot — Git Ignore
+# ============================================
+
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data & Database
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Resumes (sensitive)
+resumes/*.pdf
+resumes/*.docx
+resumes/*.doc
+
+# Cover Letters (generated)
+cover_letters/
+
+# Playwright
+.playwright/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
